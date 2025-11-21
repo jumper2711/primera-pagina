@@ -1,0 +1,446 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Robótica & Tecnología</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/custom.css">
+    <style>
+        /* Estilos para el menú móvil */
+        .mobile-menu {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        
+        .mobile-menu.open {
+            max-height: 500px;
+        }
+        
+        /* Estilos para el autocompletado */
+        .autocomplete-items {
+            position: absolute;
+            border: 1px solid #4b5563;
+            border-bottom: none;
+            border-top: none;
+            z-index: 99;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background-color: #374151;
+        }
+        
+        .autocomplete-items div {
+            padding: 10px;
+            cursor: pointer;
+            border-bottom: 1px solid #4b5563;
+        }
+        
+        .autocomplete-items div:hover {
+            background-color: #4b5563;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans">
+    <!-- Menú de navegación -->
+    <nav class="bg-gray-800 shadow-lg fixed w-full z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <i class="fas fa-robot text-2xl text-cyan-400"></i>
+                    <span class="text-xl font-bold bg-gradient-to-r from-pink-500 via-purple-500 to-cyan-400 bg-clip-text text-transparent">RoboTech</span>
+                </a>
+                
+                <!-- Menú para desktop -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-cyan-400 hover:text-pink-500 transition">Inicio</a>
+                    <a href="acerca.html" class="hover:text-cyan-400 transition">Nosotros</a>
+                    <a href="servicios.html" class="hover:text-cyan-400 transition">Servicios</a>
+                    <a href="blog.html" class="hover:text-cyan-400 transition">Blog</a>
+                    <a href="contacto.html" class="hover:text-cyan-400 transition">Contacto</a>
+                </div>
+                
+                <!-- Botón móvil -->
+                <button id="mobile-menu-button" class="md:hidden text-gray-300 hover:text-white">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <!-- Menú móvil -->
+            <div id="mobile-menu" class="mobile-menu md:hidden">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                    <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Inicio</a>
+                    <a href="acerca.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Nosotros</a>
+                    <a href="servicios.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Servicios</a>
+                    <a href="blog.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Blog</a>
+                    <a href="contacto.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero específico para Blog -->
+    <section class="relative bg-[url('../img/hero-bg.jpg')] bg-cover bg-center h-screen flex items-center">  
+        <div class="absolute inset-0 bg-black opacity-50"></div>  
+        <img src="css/img/principal3.avif" alt="Descripción de la imagen" class="w-full h-full object-cover">  
+    </section>  
+
+    <!-- Sección Principal del Blog -->
+    <section class="py-16 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-12">
+                <!-- Artículos principales -->
+                <main class="lg:w-2/3">
+                    <!-- Artículo destacado -->
+                    <article id="articulo1" class="mb-16 bg-gray-700 rounded-lg overflow-hidden shadow-lg">
+                        <img src="css/img/robotica.avif" alt="Robótica avanzada" class="w-full h-96 object-cover">
+                        <div class="p-8">
+                            <div class="flex items-center text-sm text-gray-400 mb-4">
+                                <span class="bg-cyan-400 text-gray-900 px-2 py-1 rounded mr-3">Destacado</span>
+                                <span><i class="far fa-calendar-alt mr-1"></i> 15 Mayo 2024</span>
+                                <span class="mx-3">|</span>
+                                <span><i class="far fa-user mr-1"></i> Dra. Laura Méndez</span>
+                            </div>
+                            <h2 class="text-3xl font-bold mb-4">El futuro de la robótica humanoide: Avances y aplicaciones prácticas</h2>
+                            <p class="text-gray-300 mb-6">La robótica humanoide está experimentando un desarrollo acelerado gracias a los avances en inteligencia artificial, materiales ligeros y sistemas de locomoción más eficientes. En este artículo exploramos cómo estas tecnologías están convergiendo para crear robots con capacidades cada vez más similares a las humanas.</p>
+                            
+                            <div class="mb-6">
+                                <h3 class="text-xl font-bold mb-3">Nuevos materiales y diseños</h3>
+                                <p class="text-gray-300 mb-4">Los últimos desarrollos en materiales compuestos y aleaciones ligeras están permitiendo la creación de estructuras robóticas más resistentes y al mismo tiempo más ligeras. Esto es crucial para la movilidad y eficiencia energética de los humanoides.</p>
+                                <p class="text-gray-300">Empresas como Boston Dynamics y Agility Robotics están liderando la carrera en el desarrollo de robots bípedos capaces de navegar en entornos humanos sin problemas, superando obstáculos y realizando tareas complejas.</p>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <h3 class="text-xl font-bold mb-3">Aplicaciones en el mundo real</h3>
+                                <p class="text-gray-300 mb-4">Más allá de los laboratorios, los robots humanoides están comenzando a tener aplicaciones prácticas en diversos sectores:</p>
+                                <ul class="text-gray-300 mb-4 list-disc pl-6 space-y-2">
+                                    <li><strong>Atención al cliente:</strong> Recepción en hoteles y centros comerciales</li>
+                                    <li><strong>Asistencia a personas mayores:</strong> Ayuda en hogares y centros geriátricos</li>
+                                    <li><strong>Logística:</strong> Manipulación de paquetes en almacenes</li>
+                                    <li><strong>Exploración espacial:</strong> Misiones en entornos extremos</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <h3 class="text-xl font-bold mb-3">Desafíos éticos y sociales</h3>
+                                <p class="text-gray-300">El desarrollo de robots cada vez más humanos plantea importantes cuestiones éticas sobre su integración en la sociedad, el impacto en el empleo y las relaciones humano-robot. Es fundamental establecer marcos regulatorios que guíen este desarrollo tecnológico de manera responsable.</p>
+                            </div>
+                            
+                            <div class="flex flex-wrap gap-4 mb-6">
+                                <span class="bg-gray-600 text-cyan-400 px-3 py-1 rounded-full text-sm">#Robótica</span>
+                                <span class="bg-gray-600 text-pink-400 px-3 py-1 rounded-full text-sm">#IA</span>
+                                <span class="bg-gray-600 text-purple-400 px-3 py-1 rounded-full text-sm">#Tecnología</span>
+                                <span class="bg-gray-600 text-green-400 px-3 py-1 rounded-full text-sm">#Innovación</span>
+                            </div>
+                    </article>
+                    
+                    <!-- Artículo 2 -->
+                    <article id="articulo2" class="mb-16 bg-gray-700 rounded-lg overflow-hidden shadow-lg">
+                        <img src="css/img/medicina.jpg" alt="IA en medicina" class="w-full h-64 object-cover">
+                        <div class="p-8">
+                            <div class="flex items-center text-sm text-gray-400 mb-4">
+                                <span><i class="far fa-calendar-alt mr-1"></i> 8 Mayo 2024</span>
+                                <span class="mx-3">|</span>
+                                <span><i class="far fa-user mr-1"></i> Ing. Carlos Ríos</span>
+                            </div>
+                            <h2 class="text-3xl font-bold mb-4">Cómo la IA está revolucionando el diagnóstico médico</h2>
+                            <p class="text-gray-300 mb-6">Los algoritmos de inteligencia artificial están demostrando una precisión sorprendente en el diagnóstico de enfermedades, a veces superando a los especialistas humanos. Exploramos los últimos avances y lo que significan para el futuro de la medicina.</p>
+                            
+                            <div class="flex flex-wrap gap-4 mb-6">
+                                <span class="bg-gray-600 text-pink-400 px-3 py-1 rounded-full text-sm">#IA</span>
+                                <span class="bg-gray-600 text-green-400 px-3 py-1 rounded-full text-sm">#Salud</span>
+                                <span class="bg-gray-600 text-cyan-400 px-3 py-1 rounded-full text-sm">#Tecnología</span>
+                            </div>
+                            
+                            <a href="#" class="inline-block bg-transparent border border-cyan-400 text-cyan-400 hover:bg-cyan-400/10 font-bold py-2 px-6 rounded transition duration-300">
+                                Leer artículo completo
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <!-- Artículo 3 -->
+                    <article id="articulo3" class="mb-16 bg-gray-700 rounded-lg overflow-hidden shadow-lg">
+                        <img src="css/img/lot.jpg" alt="Tendencias IoT" class="w-full h-64 object-cover">
+                        <div class="p-8">
+                            <div class="flex items-center text-sm text-gray-400 mb-4">
+                                <span><i class="far fa-calendar-alt mr-1"></i> 1 Mayo 2024</span>
+                                <span class="mx-3">|</span>
+                                <span><i class="far fa-user mr-1"></i> Ing. Javier López</span>
+                            </div>
+                            <h2 class="text-3xl font-bold mb-4">Tendencias en IoT para 2024: Conectividad 5G y edge computing</h2>
+                            <p class="text-gray-300 mb-6">El Internet de las Cosas está evolucionando rápidamente gracias a la implementación de redes 5G y el procesamiento en el edge. Analizamos cómo estas tecnologías están permitiendo aplicaciones IoT más rápidas, seguras y escalables.</p>
+                            
+                            <div class="flex flex-wrap gap-4 mb-6">
+                                <span class="bg-gray-600 text-purple-400 px-3 py-1 rounded-full text-sm">#IoT</span>
+                                <span class="bg-gray-600 text-blue-400 px-3 py-1 rounded-full text-sm">#5G</span>
+                                <span class="bg-gray-600 text-yellow-400 px-3 py-1 rounded-full text-sm">#EdgeComputing</span>
+                            </div>
+                            
+                            <a href="#" class="inline-block bg-transparent border border-cyan-400 text-cyan-400 hover:bg-cyan-400/10 font-bold py-2 px-6 rounded transition duration-300">
+                                Leer artículo completo
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <!-- Artículo 4 -->
+                    <article class="mb-16 bg-gray-700 rounded-lg overflow-hidden shadow-lg">
+                        <img src="css/img/realidadaumentada.jpg" alt="Realidad aumentada" class="w-full h-64 object-cover">
+                        <div class="p-8">
+                            <div class="flex items-center text-sm text-gray-400 mb-4">
+                                <span><i class="far fa-calendar-alt mr-1"></i> 24 Abril 2024</span>
+                                <span class="mx-3">|</span>
+                                <span><i class="far fa-user mr-1"></i> Diseñ. Ana Torres</span>
+                            </div>
+                            <h2 class="text-3xl font-bold mb-4">Realidad aumentada en la industria: Mejorando la eficiencia operativa</h2>
+                            <p class="text-gray-300 mb-6">La realidad aumentada está transformando la forma en que los técnicos realizan mantenimiento, los operarios controlan procesos y los diseñadores crean prototipos. Casos de éxito y lecciones aprendidas en implementaciones industriales.</p>
+                            
+                            <div class="flex flex-wrap gap-4 mb-6">
+                                <span class="bg-gray-600 text-red-400 px-3 py-1 rounded-full text-sm">#RealidadAumentada</span>
+                                <span class="bg-gray-600 text-orange-400 px-3 py-1 rounded-full text-sm">#Industria</span>
+                                <span class="bg-gray-600 text-green-400 px-3 py-1 rounded-full text-sm">#Innovación</span>
+                            </div>
+                            
+                            <a href="#" class="inline-block bg-transparent border border-cyan-400 text-cyan-400 hover:bg-cyan-400/10 font-bold py-2 px-6 rounded transition duration-300">
+                                Leer artículo completo
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <!-- Navegación de artículos -->
+                    <div class="flex justify-between">
+                        <a href="#" class="bg-gray-700 hover:bg-gray-600 text-white font-bold py-2 px-4 rounded transition duration-300">
+                            ← Artículos anteriores
+                        </a>
+                        <a href="#" class="bg-gray-700 hover:bg-gray-600 text-white font-bold py-2 px-4 rounded transition duration-300">
+                            Artículos recientes →
+                        </a>
+                    </div>
+                </main>
+                
+                <!-- Sidebar -->
+                <aside class="lg:w-1/3">
+                    <!-- Buscador con autocompletado -->
+                    <div class="bg-gray-700 p-6 rounded-lg shadow-lg mb-8 relative">
+                        <h3 class="text-xl font-bold mb-4 flex items-center">
+                            <i class="fas fa-search mr-2 text-cyan-400"></i>
+                            Buscar en el blog
+                        </h3>
+                        <form class="flex relative">
+                            <input type="text" id="search-input" placeholder="Buscar artículos..." class="bg-gray-600 text-white px-4 py-2 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-cyan-400 w-full" autocomplete="off">
+                            <button type="submit" class="bg-cyan-500 hover:bg-cyan-600 text-white px-4 py-2 rounded-r-lg transition duration-300">
+                                <i class="fas fa-search"></i>
+                            </button>
+                            <div id="autocomplete-results" class="autocomplete-items hidden"></div>
+                        </form>
+                    </div>
+                    
+                    <!-- Categorías -->
+                    <div class="bg-gray-700 p-6 rounded-lg shadow-lg mb-8">
+                        <h3 class="text-xl font-bold mb-4 flex items-center">
+                            <i class="fas fa-folder mr-2 text-pink-500"></i>
+                            Categorías
+                        </h3>
+                        <ul class="space-y-2">
+                            <li>
+                                <a href="#" class="flex justify-between items-center text-gray-300 hover:text-cyan-400 transition">
+                                    <span>Robótica</span>
+                                    <span class="bg-gray-600 text-xs px-2 py-1 rounded-full">12</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="flex justify-between items-center text-gray-300 hover:text-cyan-400 transition">
+                                    <span>Inteligencia Artificial</span>
+                                    <span class="bg-gray-600 text-xs px-2 py-1 rounded-full">8</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="flex justify-between items-center text-gray-300 hover:text-cyan-400 transition">
+                                    <span>Internet de las Cosas</span>
+                                    <span class="bg-gray-600 text-xs px-2 py-1 rounded-full">5</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="flex justify-between items-center text-gray-300 hover:text-cyan-400 transition">
+                                    <span>Automatización</span>
+                                    <span class="bg-gray-600 text-xs px-2 py-1 rounded-full">7</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="flex justify-between items-center text-gray-300 hover:text-cyan-400 transition">
+                                    <span>Tendencias Tecnológicas</span>
+                                    <span class="bg-gray-600 text-xs px-2 py-1 rounded-full">10</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Artículos populares -->
+                    <div class="bg-gray-700 p-6 rounded-lg shadow-lg mb-8">
+                        <h3 class="text-xl font-bold mb-4 flex items-center">
+                            <i class="fas fa-fire mr-2 text-orange-400"></i>
+                            Artículos populares
+                        </h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <img src="css/img/avance.avif" alt="Artículo popular" class="w-16 h-16 object-cover rounded mr-3">
+                                <div>
+                                    <a href="#" class="font-bold hover:text-cyan-400 transition">Los 10 avances en robótica que cambiarán el mundo</a>
+                                    <p class="text-sm text-gray-400">12 Abril 2024</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <img src="css/img/avance1.avif" alt="Artículo popular" class="w-16 h-16 object-cover rounded mr-3">
+                                <div>
+                                    <a href="#" class="font-bold hover:text-cyan-400 transition">Cómo implementar IoT en tu negocio</a>
+                                    <p class="text-sm text-gray-400">5 Abril 2024</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <img src="css/img/avance2.avif" alt="Artículo popular" class="w-16 h-16 object-cover rounded mr-3">
+                                <div>
+                                    <a href="#" class="font-bold hover:text-cyan-400 transition">Guía completa de machine learning para principiantes</a>
+                                    <p class="text-sm text-gray-400">28 Marzo 2024</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tags -->
+                    <div class="bg-gray-700 p-6 rounded-lg shadow-lg">
+                        <h3 class="text-xl font-bold mb-4 flex items-center">
+                            <i class="fas fa-tags mr-2 text-purple-500"></i>
+                            Etiquetas
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            <a href="#" class="bg-gray-600 hover:bg-cyan-500 text-gray-300 hover:text-white px-3 py-1 rounded-full text-sm transition">#Robótica</a>
+                            <a href="#" class="bg-gray-600 hover:bg-pink-500 text-gray-300 hover:text-white px-3 py-1 rounded-full text-sm transition">#IA</a>
+                            <a href="#" class="bg-gray-600 hover:bg-purple-500 text-gray-300 hover:text-white px-3 py-1 rounded-full text-sm transition">#IoT</a>
+                            <a href="#" class="bg-gray-600 hover:bg-green-500 text-gray-300 hover:text-white px-3 py-1 rounded-full text-sm transition">#Automatización</a>
+                            <a href="#" class="bg-gray-600 hover:bg-blue-500 text-gray-300 hover:text-white px-3 py-1 rounded-full text-sm transition">#5G</a>
+                            <a href="#" class="bg-gray-600 hover:bg-yellow-500 text-gray-300 hover:text-white px-3 py-1 rounded-full text-sm transition">#EdgeComputing</a>
+                            <a href="#" class="bg-gray-600 hover:bg-red-500 text-gray-300 hover:text-white px-3 py-1 rounded-full text-sm transition">#RealidadAumentada</a>
+                            <a href="#" class="bg-gray-600 hover:bg-indigo-500 text-gray-300 hover:text-white px-3 py-1 rounded-full text-sm transition">#Innovación</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (igual que en index.html) -->
+    <footer class="bg-gray-900 pt-12 pb-6 border-t border-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <!-- Columna 1 -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-robot text-cyan-400 mr-2"></i>
+                        <span class="bg-gradient-to-r from-pink-500 to-cyan-400 bg-clip-text text-transparent">RoboTech</span>
+                    </h3>
+                    <p class="text-gray-400">Líderes en soluciones tecnológicas y robóticas innovadoras para el futuro.</p>
+                </div>
+                
+                <!-- Columna 2 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-cyan-400">Enlaces rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-cyan-400 transition">Inicio</a></li>
+                        <li><a href="servicios.html" class="text-gray-400 hover:text-cyan-400 transition">Servicios</a></li>
+                        <li><a href="acerca.html" class="text-gray-400 hover:text-cyan-400 transition">Nosotros</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-cyan-400 transition">Blog</a></li>
+                        <li><a href="contacto.html" class="text-gray-400 hover:text-cyan-400 transition">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Columna 3 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-cyan-400">Servicios</h4>
+                    <ul class="space-y-2">
+                        <li><a href="servicios.html#robotica" class="text-gray-400 hover:text-cyan-400 transition">Robótica Industrial</a></li>
+                        <li><a href="servicios.html#ia" class="text-gray-400 hover:text-cyan-400 transition">Inteligencia Artificial</a></li>
+                        <li><a href="servicios.html#iot" class="text-gray-400 hover:text-cyan-400 transition">Internet de las Cosas</a></li>
+                        <li><a href="servicios.html#automatizacion" class="text-gray-400 hover:text-cyan-400 transition">Automatización</a></li>
+                        <li><a href="servicios.html#consultoria" class="text-gray-400 hover:text-cyan-400 transition">Consultoría Tecnológica</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Columna 4 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-cyan-400">Contacto</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-cyan-400 mr-2"></i>
+                            Av. terebintos 1789
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone text-cyan-400 mr-2"></i>
+                            +54 93834782864 
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-cyan-400 mr-2"></i>
+                            info@robotech.com
+                        </li>
+                    </ul>
+                    
+                    <div class="mt-4">  
+                        <h5 class="text-md font-semibold mb-2 text-cyan-400">Síguenos</h5>  
+                        <div class="flex space-x-4">  
+                            <a href="https://www.facebook.com/" class="text-gray-400 hover:text-[#1877f2] transition" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-facebook text-xl"></i>  
+                            </a>  
+                            <a href="https://twitter.com/" class="text-gray-400 hover:text-[#1da1f2] transition" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-twitter text-xl"></i>  
+                            </a>  
+                            <a href="https://www.instagram.com/" class="text-gray-400 hover:text-[#e4405f] transition" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-instagram text-xl"></i>  
+                            </a>  
+                            <a href="https://www.linkedin.com/" class="text-gray-400 hover:text-[#0077b5] transition" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-linkedin-in text-xl"></i>  
+                            </a>  
+                            <a href="https://www.youtube.com/" class="text-gray-400 hover:text-[#ff0000] transition" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-youtube text-xl"></i>  
+                            </a>  
+                        </div>  
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-6 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm mb-4 md:mb-0">
+                    © 2024 RoboTech. Todos los derechos reservados.
+                </p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-500 hover:text-cyan-400 text-sm transition">Términos y condiciones</a>
+                    <a href="#" class="text-gray-500 hover:text-cyan-400 text-sm transition">Política de privacidad</a>
+               
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menú móvil
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Script para las preguntas frecuentes
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const icon = question.querySelector('i');
+                
+                answer.classList.toggle('hidden');
+                icon.classList.toggle('transform');
+                icon.classList.toggle('rotate-180');
+            });
+        });
+    </script>
+</body>
+</html>

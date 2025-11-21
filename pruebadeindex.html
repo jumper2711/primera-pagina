@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robótica & Tecnología | Innovación del Futuro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/custom.css">
+    <link rel="stylesheet" href="css/pruebaindex.css">
+</head>
+<body class="body-general">
+    <nav class="navbar fixed-nav">
+        <div class="container nav-container">
+            <div class="nav-content">
+                <a href="index.html" class="nav-brand">
+                    <i class="fas fa-robot nav-icon"></i>
+                    <span class="nav-logo-text">RoboTech</span>
+                </a>
+                
+                <div class="nav-menu-desktop">
+                    <a href="index.html" class="nav-link-active nav-link">Inicio</a>
+                    <a href="acerca.html" class="nav-link">Nosotros</a>
+                    <a href="servicios.html" class="nav-link">Servicios</a>
+                    <a href="blog.html" class="nav-link">Blog</a>
+                    <a href="contacto.html" class="nav-link">Contacto</a>
+                </div>
+                
+                <button id="mobile-menu-button" class="mobile-menu-btn">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <div id="mobile-menu" class="nav-menu-mobile hidden">
+                <a href="index.html" class="mobile-link">Inicio</a>
+                <a href="acerca.html" class="mobile-link">Nosotros</a>
+                <a href="servicios.html" class="mobile-link">Servicios</a>
+                <a href="blog.html" class="mobile-link">Blog</a>
+                <a href="contacto.html" class="mobile-link">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">  
+        <div class="hero-overlay"></div>  
+        <img src="css/img/pricipal1.avif" alt="Robótica y Tecnología" class="hero-img">  
+    </section>  
+
+    <section class="section-padding bg-dark-2">
+        <div class="container">
+            <h2 class="section-title text-center mb-12">
+                <span class="title-gradient-pink-cyan">Nuestros Servicios</span>
+            </h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="css/img/3.jpeg" alt="Robótica Industrial" class="service-img">
+                    <div class="p-6">
+                        <div class="service-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3 class="card-title">Robótica Industrial</h3>
+                        <p class="card-text">Automatización de procesos industriales con tecnología robótica de última generación.</p>
+                        <a href="servicios.html#robotica" class="card-link">Más información →</a>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <img src="css/img/2.jpg" alt="Inteligencia Artificial" class="service-img">
+                    <div class="p-6">
+                        <div class="service-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="card-title">Inteligencia Artificial</h3>
+                        <p class="card-text">Soluciones de IA personalizadas para análisis de datos y automatización inteligente.</p>
+                        <a href="servicios.html#ia" class="card-link">Más información →</a>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <img src="css/img/4.jpg" alt="IoT" class="service-img">
+                    <div class="p-6">
+                        <div class="service-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h3 class="card-title">Internet de las Cosas</h3>
+                        <p class="card-text">Implementación de sistemas IoT para conectividad y control remoto de dispositivos.</p>
+                        <a href="servicios.html#iot" class="card-link">Más información →</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="servicios.html" class="btn btn-primary-gradient">
+                    Ver todos los servicios
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-dark-1">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image-wrapper">
+                    <img src="css/img/5.webp" alt="Nuestro equipo" class="about-img">
+                </div>
+                <div class="about-text-wrapper">
+                    <h2 class="section-title mb-6">
+                        <span class="title-gradient-cyan-pink">Quiénes Somos</span>
+                    </h2>
+                    <p class="text-lg text-gray-300 mb-4">
+                        Somos un equipo de expertos en tecnología y robótica comprometidos con la innovación y el desarrollo de soluciones avanzadas para los desafíos del mañana.
+                    </p>
+                    <p class="text-lg text-gray-300 mb-6">
+                        Con más de 10 años de experiencia en el sector, hemos ayudado a más de 200 empresas a implementar tecnologías disruptivas que transforman sus operaciones.
+                    </p>
+                    <a href="acerca.html" class="btn btn-secondary">
+                        Conoce más sobre nosotros
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-dark-2">
+        <div class="container">
+            <h2 class="section-title text-center mb-12">
+                <span class="title-gradient-pink-cyan">Últimas Noticias</span>
+            </h2>
+            
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <img src="css/img/6.jpg" alt="Avances en robótica" class="blog-img">
+                    <div class="p-6">
+                        <span class="blog-date">15 Mayo 2025</span>
+                        <h3 class="blog-title">Avances revolucionarios en robótica humanoides</h3>
+                        <p class="blog-summary">Exploramos los últimos desarrollos en robótica humanoide y sus aplicaciones prácticas en diversos sectores industriales.</p>
+                        <a href="blog.html#articulo1" class="blog-link">Leer más →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <img src="css/img/7.webp" alt="IA en medicina" class="blog-img">
+                    <div class="p-6">
+                        <span class="blog-date">8 Mayo 2024</span>
+                        <h3 class="blog-title">Cómo la IA está transformando la medicina</h3>
+                        <p class="blog-summary">Análisis de los impactos más significativos de la inteligencia artificial en el diagnóstico y tratamiento médico.</p>
+                        <a href="blog.html#articulo2" class="blog-link">Leer más →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <img src="css/img/8.jpg" alt="Tendencias IoT" class="blog-img">
+                    <div class="p-6">
+                        <span class="blog-date">1 Mayo 2024</span>
+                        <h3 class="blog-title">Tendencias en IoT para 2024</h3>
+                        <p class="blog-summary">Las principales tendencias y desarrollos en el Internet de las Cosas que marcarán el rumbo este año.</p>
+                        <a href="blog.html#articulo3" class="blog-link">Leer más →</a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="blog.html" class="btn btn-secondary-gradient">
+                    Ver todas las noticias
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding cta-section">
+        <div class="container text-center">
+            <h2 class="cta-title">¿Listo para transformar tu negocio con tecnología?</h2>
+            <p class="cta-subtitle">Nuestros expertos están listos para ayudarte a implementar soluciones tecnológicas que impulsen tu crecimiento.</p>
+            <div class="cta-actions">
+                <a href="contacto.html" class="btn btn-cta-primary">
+                    Contáctanos ahora
+                </a>
+                <a href="servicios.html" class="btn btn-cta-secondary">
+                    Nuestros servicios
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="footer-brand">
+                        <i class="fas fa-robot text-cyan-400 mr-2"></i>
+                        <span class="nav-logo-text">RoboTech</span>
+                    </h3>
+                    <p class="footer-text">Líderes en soluciones tecnológicas y robóticas innovadoras para el futuro.</p>
+                </div>
+                
+                <div>
+                    <h4 class="footer-heading">Enlaces rápidos</h4>
+                    <ul class="footer-list">
+                        <li><a href="index.html" class="footer-link">Inicio</a></li>
+                        <li><a href="servicios.html" class="footer-link">Servicios</a></li>
+                        <li><a href="acerca.html" class="footer-link">Nosotros</a></li>
+                        <li><a href="blog.html" class="footer-link">Blog</a></li>
+                        <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-heading">Servicios</h4>
+                    <ul class="footer-list">
+                        <li><a href="servicios.html#robotica" class="footer-link">Robótica Industrial</a></li>
+                        <li><a href="servicios.html#ia" class="footer-link">Inteligencia Artificial</a></li>
+                        <li><a href="servicios.html#iot" class="footer-link">Internet de las Cosas</a></li>
+                        <li><a href="servicios.html#automatizacion" class="footer-link">Automatización</a></li>
+                        <li><a href="servicios.html#consultoria" class="footer-link">Consultoría Tecnológica</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-heading">Contacto</h4>
+                    <ul class="footer-contact-list">
+                        <li class="contact-item">
+                            <i class="fas fa-map-marker-alt footer-icon mr-2"></i>
+                            Av. terebintos 1789
+                        </li>
+                        <li class="contact-item">
+                            <i class="fas fa-phone footer-icon mr-2"></i>
+                            +54 93834782864 
+                        </li>
+                        <li class="contact-item">
+                            <i class="fas fa-envelope footer-icon mr-2"></i>
+                            info@robotech.com
+                        </li>
+                    </ul>
+                    
+                    <div class="footer-social-wrapper">  
+                        <h5 class="footer-social-heading">Síguenos</h5>  
+                        <div class="footer-social-links">  
+                            <a href="https://www.facebook.com/" class="social-link facebook" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-facebook text-xl"></i>  
+                            </a>  
+                            <a href="https://twitter.com/" class="social-link twitter" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-twitter text-xl"></i>  
+                            </a>  
+                            <a href="https://www.instagram.com/" class="social-link instagram" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-instagram text-xl"></i>  
+                            </a>  
+                            <a href="https://www.linkedin.com/" class="social-link linkedin" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-linkedin-in text-xl"></i>  
+                            </a>  
+                            <a href="https://www.youtube.com/" class="social-link youtube" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-youtube text-xl"></i>  
+                            </a>  
+                        </div>  
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copy">
+                    © 2024 RoboTech. Todos los derechos reservados.
+                </p>
+                <div class="footer-links-bottom">
+                    <a href="#" class="footer-link-bottom">Términos y condiciones</a>
+                    <a href="#" class="footer-link-bottom">Política de privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menú móvil
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+    
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    
+        // Script para las preguntas frecuentes (se mantiene igual)
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const icon = question.querySelector('i');
+    
+                answer.classList.toggle('hidden');
+                icon.classList.toggle('transform'); // Estos toggles ya no son puramente CSS, pero simulan el comportamiento
+                icon.classList.toggle('rotate-180'); // de Tailwind con JS
+            });
+        });
+    </script>
+</body>
+</html>

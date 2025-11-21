@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robótica & Tecnología | Innovación del Futuro</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans">
+    <!-- Menú de navegación -->
+    <nav class="bg-gray-800 shadow-lg. fixed w-full z-50">
+        <div class="container max-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <i class="fas fa-robot text-2xl text-cyan-400"></i>
+                    <span class="text-xl font-bold bg-gradient-to-r from-pink-500 via-purple-500 to-cyan-400 bg-clip-text text-transparent">RoboTech</span>
+                </a>
+                
+                <!-- Menú para desktop -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-cyan-400 hover:text-pink-500 transition">Inicio</a>
+                    <a href="acerca.html" class="hover:text-cyan-400 transition">Nosotros</a>
+                    <a href="servicios.html" class="hover:text-cyan-400 transition">Servicios</a>
+                    <a href="blog.html" class="hover:text-cyan-400 transition">Blog</a>
+                    <a href="contacto.html" class="hover:text-cyan-400 transition">Contacto</a>
+                </div>
+                
+                <!-- Botón móvil -->
+                <button id="mobile-menu-button" class="md:hidden text-gray-300 hover:text-white">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <!-- Menú móvil (oculto por defecto) -->
+            <div id="mobile-menu" class="md:hidden hidden pb-4">
+                <a href="index.html" class="block py-2 px-4 text-sm hover:bg-gray-700">Inicio</a>
+                <a href="acerca.html" class="block py-2 px-4 text-sm hover:bg-gray-700">Nosotros</a>
+                <a href="servicios.html" class="block py-2 px-4 text-sm hover:bg-gray-700">Servicios</a>
+                <a href="blog.html" class="block py-2 px-4 text-sm hover:bg-gray-700">Blog</a>
+                <a href="contacto.html" class="block py-2 px-4 text-sm hover:bg-gray-700">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero -->
+    <section class="relative bg-[url('../img/hero-bg.jpg')] bg-cover bg-center h-screen flex items-center">  
+        <div class="absolute inset-0 bg-black opacity-50"></div>  
+        <img src="css/img/pricipal1.avif" alt="Descripción de la imagen" class="w-full h-full object-cover">  
+    </section>  
+
+    <!-- Sección de Servicios Destacados -->
+    <section class="py-16 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">
+                <span class="bg-gradient-to-r from-pink-500 to-cyan-400 bg-clip-text text-transparent">Nuestros Servicios</span>
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Servicio 1 -->
+                <div class="bg-gray-700 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-2">
+                    <img src="css/img/3.jpeg" alt="Robótica Industrial" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="text-cyan-400 text-2xl mb-2">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <img src="" alt="">
+                        <h3 class="text-xl font-bold mb-2">Robótica Industrial</h3>
+                        <p class="text-gray-300">Automatización de procesos industriales con tecnología robótica de última generación.</p>
+                        <a href="servicios.html#robotica" class="mt-4 inline-block text-cyan-400 hover:text-cyan-300 transition">Más información →</a>
+                    </div>
+                </div>
+                
+                <!-- Servicio 2 -->
+                <div class="bg-gray-700 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-2">
+                    <img src="css/img/2.jpg" alt="Inteligencia Artificial" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="text-cyan-400 text-2xl mb-2">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Inteligencia Artificial</h3>
+                        <p class="text-gray-300">Soluciones de IA personalizadas para análisis de datos y automatización inteligente.</p>
+                        <a href="servicios.html#ia" class="mt-4 inline-block text-cyan-400 hover:text-cyan-300 transition">Más información →</a>
+                    </div>
+                </div>
+                
+                <!-- Servicio 3 -->
+                <div class="bg-gray-700 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-2">
+                    <img src="css/img/4.jpg" alt="IoT" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="text-cyan-400 text-2xl mb-2">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Internet de las Cosas</h3>
+                        <p class="text-gray-300">Implementación de sistemas IoT para conectividad y control remoto de dispositivos.</p>
+                        <a href="servicios.html#iot" class="mt-4 inline-block text-cyan-400 hover:text-cyan-300 transition">Más información →</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="servicios.html" class="inline-block bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 text-white font-bold py-3 px-8 rounded-full transition duration-300">
+                    Ver todos los servicios
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Acerca de (resumen) -->
+    <section class="py-16 bg-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="css/img/5.webp" alt="Nuestro equipo" class="rounded-lg shadow-xl w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6">
+                        <span class="bg-gradient-to-r from-cyan-400 to-pink-500 bg-clip-text text-transparent">Quiénes Somos</span>
+                    </h2>
+                    <p class="text-lg text-gray-300 mb-4">
+                        Somos un equipo de expertos en tecnología y robótica comprometidos con la innovación y el desarrollo de soluciones avanzadas para los desafíos del mañana.
+                    </p>
+                    <p class="text-lg text-gray-300 mb-6">
+                        Con más de 10 años de experiencia en el sector, hemos ayudado a más de 200 empresas a implementar tecnologías disruptivas que transforman sus operaciones.
+                    </p>
+                    <a href="acerca.html" class="inline-block bg-transparent border-2 border-cyan-400 hover:bg-cyan-400/10 text-cyan-400 font-bold py-3 px-6 rounded-lg transition duration-300">
+                        Conoce más sobre nosotros
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Blog/Noticias -->
+    <section class="py-16 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">
+                <span class="bg-gradient-to-r from-pink-500 to-cyan-400 bg-clip-text text-transparent">Últimas Noticias</span>
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Artículo 1 -->
+                <article class="bg-gray-700 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                    <img src="css/img/6.jpg" alt="Avances en robótica" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-sm text-cyan-400">15 Mayo 2025</span>
+                        <h3 class="text-xl font-bold my-2">Avances revolucionarios en robótica humanoides</h3>
+                        <p class="text-gray-300 mb-4">Exploramos los últimos desarrollos en robótica humanoide y sus aplicaciones prácticas en diversos sectores industriales.</p>
+                        <a href="blog.html#articulo1" class="text-pink-400 hover:text-pink-300 transition">Leer más →</a>
+                    </div>
+                </article>
+                
+                <!-- Artículo 2 -->
+                <article class="bg-gray-700 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                    <img src="css/img/7.webp" alt="IA en medicina" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-sm text-cyan-400">8 Mayo 2024</span>
+                        <h3 class="text-xl font-bold my-2">Cómo la IA está transformando la medicina</h3>
+                        <p class="text-gray-300 mb-4">Análisis de los impactos más significativos de la inteligencia artificial en el diagnóstico y tratamiento médico.</p>
+                        <a href="blog.html#articulo2" class="text-pink-400 hover:text-pink-300 transition">Leer más →</a>
+                    </div>
+                </article>
+                
+                <!-- Artículo 3 -->
+                <article class="bg-gray-700 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                    <img src="css/img/8.jpg" alt="Tendencias IoT" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-sm text-cyan-400">1 Mayo 2024</span>
+                        <h3 class="text-xl font-bold my-2">Tendencias en IoT para 2024</h3>
+                        <p class="text-gray-300 mb-4">Las principales tendencias y desarrollos en el Internet de las Cosas que marcarán el rumbo este año.</p>
+                        <a href="blog.html#articulo3" class="text-pink-400 hover:text-pink-300 transition">Leer más →</a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="blog.html" class="inline-block bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-bold py-3 px-8 rounded-full transition duration-300">
+                    Ver todas las noticias
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección CTA -->
+    <section class="py-16 bg-gradient-to-r from-cyan-900 to-purple-900">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">¿Listo para transformar tu negocio con tecnología?</h2>
+            <p class="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">Nuestros expertos están listos para ayudarte a implementar soluciones tecnológicas que impulsen tu crecimiento.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="contacto.html" class="bg-white hover:bg-gray-100 text-gray-900 font-bold py-3 px-8 rounded-full transition duration-300">
+                    Contáctanos ahora
+                </a>
+                <a href="servicios.html" class="bg-transparent border-2 border-white hover:bg-white/10 text-white font-bold py-3 px-8 rounded-full transition duration-300">
+                    Nuestros servicios
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 pt-12 pb-6 border-t border-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <!-- Columna 1 -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-robot text-cyan-400 mr-2"></i>
+                        <span class="bg-gradient-to-r from-pink-500 to-cyan-400 bg-clip-text text-transparent">RoboTech</span>
+                    </h3>
+                    <p class="text-gray-400">Líderes en soluciones tecnológicas y robóticas innovadoras para el futuro.</p>
+                </div>
+                
+                <!-- Columna 2 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-cyan-400">Enlaces rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-cyan-400 transition">Inicio</a></li>
+                        <li><a href="servicios.html" class="text-gray-400 hover:text-cyan-400 transition">Servicios</a></li>
+                        <li><a href="acerca.html" class="text-gray-400 hover:text-cyan-400 transition">Nosotros</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-cyan-400 transition">Blog</a></li>
+                        <li><a href="contacto.html" class="text-gray-400 hover:text-cyan-400 transition">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Columna 3 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-cyan-400">Servicios</h4>
+                    <ul class="space-y-2">
+                        <li><a href="servicios.html#robotica" class="text-gray-400 hover:text-cyan-400 transition">Robótica Industrial</a></li>
+                        <li><a href="servicios.html#ia" class="text-gray-400 hover:text-cyan-400 transition">Inteligencia Artificial</a></li>
+                        <li><a href="servicios.html#iot" class="text-gray-400 hover:text-cyan-400 transition">Internet de las Cosas</a></li>
+                        <li><a href="servicios.html#automatizacion" class="text-gray-400 hover:text-cyan-400 transition">Automatización</a></li>
+                        <li><a href="servicios.html#consultoria" class="text-gray-400 hover:text-cyan-400 transition">Consultoría Tecnológica</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Columna 4 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-cyan-400">Contacto</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-cyan-400 mr-2"></i>
+                            Av. terebintos 1789
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone text-cyan-400 mr-2"></i>
+                            +54 93834782864 
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-cyan-400 mr-2"></i>
+                            info@robotech.com
+                        </li>
+                    </ul>
+                    
+                    <div class="mt-4">  
+                        <h5 class="text-md font-semibold mb-2 text-cyan-400">Síguenos</h5>  
+                        <div class="flex space-x-4">  
+                            <a href="https://www.facebook.com/" class="text-gray-400 hover:text-[#1877f2] transition" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-facebook text-xl"></i>  
+                            </a>  
+                            <a href="https://twitter.com/" class="text-gray-400 hover:text-[#1da1f2] transition" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-twitter text-xl"></i>  
+                            </a>  
+                            <a href="https://www.instagram.com/" class="text-gray-400 hover:text-[#e4405f] transition" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-instagram text-xl"></i>  
+                            </a>  
+                            <a href="https://www.linkedin.com/" class="text-gray-400 hover:text-[#0077b5] transition" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-linkedin-in text-xl"></i>  
+                            </a>  
+                            <a href="https://www.youtube.com/" class="text-gray-400 hover:text-[#ff0000] transition" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-youtube text-xl"></i>  
+                            </a>  
+                        </div>  
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-6 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm mb-4 md:mb-0">
+                    © 2024 RoboTech. Todos los derechos reservados.
+                </p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-500 hover:text-cyan-400 text-sm transition">Términos y condiciones</a>
+                    <a href="#" class="text-gray-500 hover:text-cyan-400 text-sm transition">Política de privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menú móvil
+        // Obtiene el botón que activa el menú móvil
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        // Obtiene el elemento del menú móvil
+        const mobileMenu = document.getElementById('mobile-menu');
+    
+        // Añade un evento de clic al botón del menú móvil
+        mobileMenuButton.addEventListener('click', () => {
+            // Alterna la clase 'hidden' para mostrar u ocultar el menú
+            mobileMenu.classList.toggle('hidden');
+        });
+    
+        // Script para las preguntas frecuentes
+        // Selecciona todos los elementos con la clase 'faq-question'
+        document.querySelectorAll('.faq-question').forEach(question => {
+            // Añade un evento de clic a cada pregunta
+            question.addEventListener('click', () => {
+                // Obtiene el elemento que contiene la respuesta (el siguiente hermano en el DOM)
+                const answer = question.nextElementSibling;
+                // Obtiene el ícono dentro de la pregunta para rotarlo
+                const icon = question.querySelector('i');
+    
+                // Alterna la visibilidad de la respuesta
+                answer.classList.toggle('hidden');
+                // Alterna la clase 'transform' para animar la flecha o ícono
+                icon.classList.toggle('transform');
+                // Alterna la rotación de 180 grados en el ícono
+                icon.classList.toggle('rotate-180');
+            });
+        });
+    </script>
+</body>
+</html>

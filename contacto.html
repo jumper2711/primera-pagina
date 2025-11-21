@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Robótica & Tecnología</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans">
+    <!-- Menú de navegación corregido -->
+    <nav class="bg-gray-800 shadow-lg fixed w-full z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <i class="fas fa-robot text-2xl text-cyan-400"></i>
+                    <span class="text-xl font-bold bg-gradient-to-r from-pink-500 via-purple-500 to-cyan-400 bg-clip-text text-transparent">RoboTech</span>
+                </a>
+                
+                <!-- Menú para desktop -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-cyan-400 hover:text-pink-500 transition">Inicio</a>
+                    <a href="acerca.html" class="hover:text-cyan-400 transition">Nosotros</a>
+                    <a href="servicios.html" class="hover:text-cyan-400 transition">Servicios</a>
+                    <a href="blog.html" class="hover:text-cyan-400 transition">Blog</a>
+                    <a href="contacto.html" class="hover:text-cyan-400 transition">Contacto</a>
+                </div>
+                
+                <!-- Botón móvil -->
+                <button id="mobile-menu-button" class="md:hidden text-gray-300 hover:text-white focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <!-- Menú móvil (añadido) -->
+            <div id="mobile-menu" class="md:hidden hidden pb-4">
+                <div class="flex flex-col space-y-2 px-2 pt-2">
+                    <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-white bg-gray-900">Inicio</a>
+                    <a href="acerca.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Nosotros</a>
+                    <a href="servicios.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Servicios</a>
+                    <a href="blog.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Blog</a>
+                    <a href="contacto.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero específico para Contacto -->
+    <section class="relative bg-[url('../img/hero-bg.jpg')] bg-cover bg-center h-screen flex items-center">  
+        <div class="absolute inset-0 bg-black opacity-50"></div>  
+        <img src="css/img/pricipal2.avif" alt="Descripción de la imagen" class="w-full h-full object-cover">  
+    </section>  
+
+    <!-- Sección de Contacto -->
+    <section class="py-16 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-12">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4 text-white">
+                    <span class="bg-gradient-to-r from-pink-500 via-purple-500 to-cyan-400 bg-clip-text text-transparent">Contáctanos</span>
+                </h1>
+                <p class="text-xl text-gray-300 max-w-2xl mx-auto">Estamos aquí para responder tus preguntas y ayudarte con tus proyectos tecnológicos</p>
+                <!-- Formulario de contacto -->
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl font-bold mb-8">
+                        <span class="bg-gradient-to-r from-cyan-400 to-pink-500 bg-clip-text text-transparent">Envía un mensaje</span>
+                    </h2>
+                    
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="nombre" class="block text-gray-300 mb-2">Nombre *</label>
+                                <input type="text" id="nombre" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-400" required>
+                            </div>
+                            <div>
+                                <label for="apellido" class="block text-gray-300 mb-2">Apellido *</label>
+                                <input type="text" id="apellido" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-400" required>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-gray-300 mb-2">Correo electrónico *</label>
+                            <input type="email" id="email" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-400" required>
+                        </div>
+                        
+                        <div>
+                            <label for="telefono" class="block text-gray-300 mb-2">Teléfono</label>
+                            <input type="tel" id="telefono" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-400">
+                        </div>
+                        
+                        <div>
+                            <label for="servicio" class="block text-gray-300 mb-2">Servicio de interés</label>
+                            <select id="servicio" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-400">
+                                <option value="">Selecciona un servicio</option>
+                                <option value="robotica">Robótica Industrial</option>
+                                <option value="ia">Inteligencia Artificial</option>
+                                <option value="iot">Internet de las Cosas</option>
+                                <option value="automatizacion">Automatización</option>
+                                <option value="consultoria">Consultoría Tecnológica</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="mensaje" class="block text-gray-300 mb-2">Mensaje *</label>
+                            <textarea id="mensaje" rows="5" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-400" required></textarea>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <input type="checkbox" id="privacidad" class="w-4 h-4 text-cyan-500 bg-gray-700 border-gray-600 rounded focus:ring-cyan-400" required>
+                            <label for="privacidad" class="ml-2 text-sm text-gray-300">Acepto la <a href="#" class="text-cyan-400 hover:underline">política de privacidad</a> *</label>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-gradient-to-r from-cyan-500 to-purple-600 hover:from-cyan-600 hover:to-purple-700 text-white font-bold py-3 px-4 rounded-lg transition duration-300">
+                            Enviar mensaje
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Información de contacto -->
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl font-bold mb-8">
+                        <span class="bg-gradient-to-r from-pink-500 to-cyan-400 bg-clip-text text-transparent">Información de contacto</span>
+                    </h2>
+                    
+                    <div class="bg-gray-700 rounded-lg p-8 shadow-lg">
+                        <div class="flex items-start mb-8">
+                            <div class="text-cyan-400 text-2xl mr-4">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Dirección</h3>
+                                <p class="text-gray-300">Av. Tecnología 1234, Piso 5</p>
+                                <p class="text-gray-300">catamarca capital</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start mb-8">
+                            <div class="text-pink-500 text-2xl mr-4">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Teléfonos</h3>
+                                <p class="text-gray-300 mb-1">+543834782864 (Oficina)</p>
+                                <p class="text-gray-300">+543834782864 (Ventas)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start mb-8">
+                            <div class="text-purple-500 text-2xl mr-4">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Correo electrónico</h3>
+                                <p class="text-gray-300 mb-1">info@robotech.com</p>
+                                <p class="text-gray-300">ventas@robotech.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="text-green-400 text-2xl mr-4">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Horario de atención</h3>
+                                <p class="text-gray-300 mb-1">Lunes a Viernes: 9:00 - 18:00 hs</p>
+                                <p class="text-gray-300">Sábados: 10:00 - 13:00 hs</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Mapa -->  
+                    <div class="mt-8 bg-gray-700 rounded-lg overflow-hidden shadow-lg">  
+                        <iframe   
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13409.18818446858!2d-65.78309519999999!3d-28.460016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f35!3m3!1m2!1s0x942a1a9d3ec2853d%3A0x31d5cd950e5f4ffe!2sFacultad%20de%20Ciencias%20Exactas%20y%20Naturales!5e0!3m2!1ses!2sar!4v1621985276860!5m2!1ses!2sar"   
+                            width="100%"   
+                            height="300"   
+                            style="border:0;"   
+                            allowfullscreen=""   
+                            loading="lazy"   
+                            class="rounded-lg">  
+                        </iframe>  
+                    </div>
+                    
+                    <!-- Redes sociales -->
+                    <div class="mt-8">  
+                        <h3 class="text-xl font-bold mb-4">Síguenos en redes sociales</h3>  
+                        <div class="flex space-x-4">  
+                            <a href="https://www.facebook.com/" class="bg-gray-700 hover:bg-[#1877f2] text-white w-12 h-12 rounded-full flex items-center justify-center transition duration-300" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-facebook-f text-xl"></i>  
+                            </a>  
+                            <a href="https://twitter.com/" class="bg-gray-700 hover:bg-[#1da1f2] text-white w-12 h-12 rounded-full flex items-center justify-center transition duration-300" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-twitter text-xl"></i>  
+                            </a>  
+                            <a href="https://www.instagram.com/" class="bg-gray-700 hover:bg-[#e4405f] text-white w-12 h-12 rounded-full flex items-center justify-center transition duration-300" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-instagram text-xl"></i>  
+                            </a>  
+                            <a href="https://www.linkedin.com/" class="bg-gray-700 hover:bg-[#0077b5] text-white w-12 h-12 rounded-full flex items-center justify-center transition duration-300" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-linkedin-in text-xl"></i>  
+                            </a>  
+                            <a href="https://www.youtube.com/" class="bg-gray-700 hover:bg-[#ff0000] text-white w-12 h-12 rounded-full flex items-center justify-center transition duration-300" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-youtube text-xl"></i>  
+                            </a>  
+                        </div>  
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Preguntas Frecuentes -->
+    <section id="faq" class="py-16 bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">
+                <span class="bg-gradient-to-r from-pink-500 to-cyan-400 bg-clip-text text-transparent">Preguntas Frecuentes</span>
+            </h2>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="space-y-4">
+                    <!-- Pregunta 1 -->
+                    <div class="bg-gray-800 rounded-lg overflow-hidden">
+                        <button class="faq-question w-full flex justify-between items-center p-6 text-left focus:outline-none">
+                            <h3 class="text-xl font-bold">¿Qué tipos de proyectos pueden desarrollar para mi empresa?</h3>
+                            <i class="fas fa-chevron-down text-cyan-400 transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-answer px-6 pb-6 hidden">
+                            <p class="text-gray-300">Desarrollamos una amplia gama de proyectos tecnológicos adaptados a las necesidades de cada cliente. Desde sistemas de automatización industrial hasta soluciones de inteligencia artificial para análisis de datos, pasando por implementaciones de IoT para monitoreo remoto. Nuestro equipo evalúa tus requerimientos específicos y propone la solución más adecuada.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Pregunta 2 -->
+                    <div class="bg-gray-800 rounded-lg overflow-hidden">
+                        <button class="faq-question w-full flex justify-between items-center p-6 text-left focus:outline-none">
+                            <h3 class="text-xl font-bold">¿Cuál es el tiempo promedio de desarrollo de un proyecto?</h3>
+                            <i class="fas fa-chevron-down text-cyan-400 transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-answer px-6 pb-6 hidden">
+                            <p class="text-gray-300">El tiempo de desarrollo varía significativamente según la complejidad del proyecto. Proyectos pequeños pueden completarse en 4-6 semanas, mientras que implementaciones más complejas pueden llevar de 3 a 6 meses. Durante la consulta inicial, proporcionamos un cronograma estimado basado en los requerimientos específicos.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Pregunta 3 -->
+                    <div class="bg-gray-800 rounded-lg overflow-hidden">
+                        <button class="faq-question w-full flex justify-between items-center p-6 text-left focus:outline-none">
+                            <h3 class="text-xl font-bold">¿Ofrecen soporte post-implementación?</h3>
+                            <i class="fas fa-chevron-down text-cyan-400 transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-answer px-6 pb-6 hidden">
+                            <p class="text-gray-300">Sí, todos nuestros proyectos incluyen un período de soporte post-implementación. Ofrecemos diferentes planes de mantenimiento que pueden incluir actualizaciones, monitoreo remoto, asistencia técnica y capacitación adicional. El soporte básico suele ser de 3 meses, con opción a extender según las necesidades del cliente.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Pregunta 4 -->
+                    <div class="bg-gray-800 rounded-lg overflow-hidden">
+                        <button class="faq-question w-full flex justify-between items-center p-6 text-left focus:outline-none">
+                            <h3 class="text-xl font-bold">¿Trabajan con empresas internacionales?</h3>
+                            <i class="fas fa-chevron-down text-cyan-400 transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-answer px-6 pb-6 hidden">
+                            <p class="text-gray-300">Absolutamente. Hemos trabajado con clientes en varios países de América Latina, Europa y Norteamérica. Adaptamos nuestros horarios cuando es necesario y utilizamos herramientas de colaboración remota para garantizar una comunicación fluida. También manejamos contratos internacionales y diferentes monedas.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Pregunta 5 -->
+                    <div class="bg-gray-800 rounded-lg overflow-hidden">
+                        <button class="faq-question w-full flex justify-between items-center p-6 text-left focus:outline-none">
+                            <h3 class="text-xl font-bold">¿Cómo es el proceso de cotización?</h3>
+                            <i class="fas fa-chevron-down text-cyan-400 transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-answer px-6 pb-6 hidden">
+                            <p class="text-gray-300">Nuestro proceso de cotización comienza con una reunión (presencial o virtual) para entender tus necesidades. Luego, nuestro equipo técnico realiza un análisis preliminar y desarrolla una propuesta detallada que incluye alcance, cronograma y costos. Esta propuesta se presenta en una segunda reunión donde podemos ajustar detalles antes de comenzar el proyecto.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-12">
+                    <p class="text-lg text-gray-300 mb-6">¿No encontraste respuesta a tu pregunta?</p>
+                    <a href="#form-contacto" class="inline-block bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 text-white font-bold py-3 px-8 rounded-full transition duration-300">
+                        Contáctanos directamente
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Trabaja con Nosotros -->
+    <section id="trabajo" class="py-16 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center mb-12">
+                <h2 class="text-3xl font-bold mb-6">
+                    <span class="bg-gradient-to-r from-cyan-400 to-pink-500 bg-clip-text text-transparent">Trabaja con Nosotros</span>
+                </h2>
+                <p class="text-lg text-gray-300">Buscamos mentes brillantes y apasionadas por la tecnología para unirse a nuestro equipo en constante crecimiento.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <!-- Posición 1 -->
+                <div class="bg-gray-700 p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold mb-3">Ingeniero de Robótica</h3>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-gray-600 text-cyan-400 px-3 py-1 rounded-full text-sm">Tiempo completo</span>
+                        <span class="bg-gray-600 text-pink-400 px-3 py-1 rounded-full text-sm">Presencial/Híbrido</span>
+                    </div>
+                    <p class="text-gray-300 mb-6">Buscamos un ingeniero especializado en robótica para diseñar y desarrollar sistemas robóticos industriales y de servicio.</p>
+                    <a href="#" class="inline-block bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-2 px-6 rounded transition duration-300">
+                        Ver detalles
+                    </a>
+                </div>
+                
+                <!-- Posición 2 -->
+                <div class="bg-gray-700 p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold mb-3">Desarrollador de IA</h3>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-gray-600 text-cyan-400 px-3 py-1 rounded-full text-sm">Tiempo completo</span>
+                        <span class="bg-gray-600 text-pink-400 px-3 py-1 rounded-full text-sm">Remoto</span>
+                    </div>
+                    <p class="text-gray-300 mb-6">Únete a nuestro equipo de IA para desarrollar algoritmos de machine learning y sistemas cognitivos avanzados.</p>
+                    <a href="#" class="inline-block bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-2 px-6 rounded transition duration-300">
+                        Ver detalles
+                    </a>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <p class="text-lg text-gray-300 mb-6">¿No ves una posición que se ajuste a tu perfil pero crees que podrías contribuir a nuestro equipo?</p>
+                <a href="#" class="inline-block bg-transparent border-2 border-cyan-400 hover:bg-cyan-400/10 text-cyan-400 font-bold py-3 px-8 rounded-full transition duration-300">
+                    Envíanos tu CV
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 pt-12 pb-6 border-t border-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <!-- Columna 1 -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-robot text-cyan-400 mr-2"></i>
+                        <span class="bg-gradient-to-r from-pink-500 to-cyan-400 bg-clip-text text-transparent">RoboTech</span>
+                    </h3>
+                    <p class="text-gray-400">Líderes en soluciones tecnológicas y robóticas innovadoras para el futuro.</p>
+                </div>
+                
+                <!-- Columna 2 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-cyan-400">Enlaces rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-cyan-400 transition">Inicio</a></li>
+                        <li><a href="servicios.html" class="text-gray-400 hover:text-cyan-400 transition">Servicios</a></li>
+                        <li><a href="acerca.html" class="text-gray-400 hover:text-cyan-400 transition">Nosotros</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-cyan-400 transition">Blog</a></li>
+                        <li><a href="contacto.html" class="text-gray-400 hover:text-cyan-400 transition">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Columna 3 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-cyan-400">Servicios</h4>
+                    <ul class="space-y-2">
+                        <li><a href="servicios.html#robotica" class="text-gray-400 hover:text-cyan-400 transition">Robótica Industrial</a></li>
+                        <li><a href="servicios.html#ia" class="text-gray-400 hover:text-cyan-400 transition">Inteligencia Artificial</a></li>
+                        <li><a href="servicios.html#iot" class="text-gray-400 hover:text-cyan-400 transition">Internet de las Cosas</a></li>
+                        <li><a href="servicios.html#automatizacion" class="text-gray-400 hover:text-cyan-400 transition">Automatización</a></li>
+                        <li><a href="servicios.html#consultoria" class="text-gray-400 hover:text-cyan-400 transition">Consultoría Tecnológica</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Columna 4 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-cyan-400">Contacto</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-cyan-400 mr-2"></i>
+                            Av. terebintos 1789
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone text-cyan-400 mr-2"></i>
+                            +54 93834782864 
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-cyan-400 mr-2"></i>
+                            info@robotech.com
+                        </li>
+                    </ul>
+                    
+                    <div class="mt-4">  
+                        <h5 class="text-md font-semibold mb-2 text-cyan-400">Síguenos</h5>  
+                        <div class="flex space-x-4">  
+                            <a href="https://www.facebook.com/" class="text-gray-400 hover:text-[#1877f2] transition" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-facebook text-xl"></i>  
+                            </a>  
+                            <a href="https://twitter.com/" class="text-gray-400 hover:text-[#1da1f2] transition" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-twitter text-xl"></i>  
+                            </a>  
+                            <a href="https://www.instagram.com/" class="text-gray-400 hover:text-[#e4405f] transition" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-instagram text-xl"></i>  
+                            </a>  
+                            <a href="https://www.linkedin.com/" class="text-gray-400 hover:text-[#0077b5] transition" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-linkedin-in text-xl"></i>  
+                            </a>  
+                            <a href="https://www.youtube.com/" class="text-gray-400 hover:text-[#ff0000] transition" target="_blank" rel="noopener noreferrer">  
+                                <i class="fab fa-youtube text-xl"></i>  
+                            </a>  
+                        </div>  
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-6 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm mb-4 md:mb-0">
+                    © 2024 RoboTech. Todos los derechos reservados.
+                </p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-500 hover:text-cyan-400 text-sm transition">Términos y condiciones</a>
+                    <a href="#" class="text-gray-500 hover:text-cyan-400 text-sm transition">Política de privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menú móvil
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Script para las preguntas frecuentes
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const icon = question.querySelector('i');
+                
+                answer.classList.toggle('hidden');
+                icon.classList.toggle('transform');
+                icon.classList.toggle('rotate-180');
+            });
+        });
+    </script>
+</body>
+</html>

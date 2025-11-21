@@ -1,0 +1,79 @@
+/* Efectos neon personalizados que complementan Tailwind */
+.neon-text {
+    text-shadow: 0 0 5px rgba(0, 255, 255, 0.8),
+                 0 0 10px rgba(0, 255, 255, 0.6),
+                 0 0 15px rgba(0, 255, 255, 0.4);
+    animation: neon-glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes neon-glow {
+    from {
+        text-shadow: 0 0 5px rgba(0, 255, 255, 0.8),
+                     0 0 10px rgba(0, 255, 255, 0.6);
+    }
+    to {
+        text-shadow: 0 0 10px rgba(0, 255, 255, 0.8),
+                     0 0 20px rgba(0, 255, 255, 0.6),
+                     0 0 30px rgba(0, 255, 255, 0.4);
+    }
+}
+
+/* Efectos para tarjetas 3D */
+.card-3d {
+    transform-style: preserve-3d;
+    transition: transform 0.5s ease;
+}
+
+.card-3d:hover {
+    transform: rotateY(15deg) rotateX(10deg) translateZ(10px);
+}
+
+/* Animación para botones */
+.btn-pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(34, 211, 238, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(34, 211, 238, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(34, 211, 238, 0);
+    }
+}
+
+/* Efecto para los LEDs */
+.led {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 5px;
+    animation: led-blink 1.5s infinite alternate;
+}
+
+.led-pink {
+    background-color: #ff00ff;
+    box-shadow: 0 0 5px #ff00ff, 0 0 10px #ff00ff;
+    animation-delay: 0s;
+}
+
+.led-blue {
+    background-color: #00ffff;
+    box-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff;
+    animation-delay: 0.5s;
+}
+
+.led-green {
+    background-color: #00ff00;
+    box-shadow: 0 0 5px #00ff00, 0 0 10px #00ff00;
+    animation-delay: 1s;
+}
+
+@keyframes led-blink {
+    from { opacity: 0.3; }
+    to { opacity: 1; }
+}
